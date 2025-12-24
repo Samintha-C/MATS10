@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Results and data files
+*.json
+*.pkl
+*.pkl.gz
+*.h5
+*.hdf5
+
+# Figures and outputs
+*.png
+*.jpg
+*.pdf
+figures*/
+qwen*/
+zephyr*/
+cot_analysis_visualizations*/
+
+# LaTeX
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
